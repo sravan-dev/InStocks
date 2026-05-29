@@ -1,0 +1,6 @@
+{
+  "name": "Indian Market Trend",
+  "description": "Monitor Indian stock market trends, track Nifty 50 and Sensex indices, manage a stock watchlist, and analyze market sentiment with AI insights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
